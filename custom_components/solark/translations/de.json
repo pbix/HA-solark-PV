@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Modbus-Schnittstelle einrichten",
+        "data": {
+          "host": "Abzufragende URL oder serielle Schnittstelle",
+          "name": "Sensorpräfix in Home Assistant",
+          "scan_interval": "Abfrageintervall in Sekunden"
+        }
+      },
+      "reconfigure": {
+        "title": "Modbus-Schnittstelle neu konfigurieren",
+        "data": {
+          "host": "Abzufragende URL oder serielle Schnittstelle",
+          "scan_interval": "Abfrageintervall in Sekunden"
+        }
+      }
+    },
+    "error": {
+      "already_configured": "Das Gerät ist bereits eingerichtet",
+      "host_already_configured": "Dieser Host ist bereits eingerichtet",
+      "invalid_host": "Ungültige IP-Adresse des Hosts"
+    },
+    "abort": {
+      "already_configured": "Das Gerät ist bereits eingerichtet",
+      "reconfigure_successful": "Neukonfiguration erfolgreich"
+    }
+  }
+}
